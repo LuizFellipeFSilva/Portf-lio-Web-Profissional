@@ -1,0 +1,21 @@
+body{
+    background-image: linear-gradient(to right,#8338FC, #CD1CED);
+    background-attachment: fixed;
+}
+h1{
+    text-align: center;
+    color:#ffff09e1;
+    text-decoration: underline;
+}
+h2{
+    color: #ffff09e1;
+}
+p{
+  color: #ffff09e1;  
+}
+a{
+    color: #ffff09e1;
+}
+li{
+    color: #ffff09e1;
+}
